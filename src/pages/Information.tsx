@@ -21,6 +21,8 @@ export function InformationPage({ page }: { page: keyof typeof titles }) {
       <h2>Data and code</h2>
       <p>The tools use official statistics from the Office for National Statistics, the Bank of England and UK house price publishers. Property tax rules link to the relevant tax authority. The software is MIT licensed.</p>
       <p>See the <ExternalLink href={`${repository}/blob/main/docs/DATA-SOURCES.md`}>source register</ExternalLink> for coverage, licences and attribution. To report an issue, use the <ExternalLink href={`${repository}/issues`}>project issue tracker</ExternalLink> with fictional inputs.</p>
+      <h2>Sister project: CoverLens</h2>
+      <p>The same team makes <ExternalLink href="https://coverlens.samuelaikulola.com">CoverLens</ExternalLink>, a free tool for the insurance, contracts and subscriptions a household already pays for: what each one covers, where two cover the same thing and when they renew. Like CostLens UK, it needs no account and keeps your details on your device. It shows what agreements say and does not recommend any product or provider.</p>
       <section className="about-team" aria-labelledby="about-team-heading">
         <h2 id="about-team-heading">Meet the team</h2>
         <ul className="team-grid" role="list">

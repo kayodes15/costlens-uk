@@ -1,5 +1,9 @@
 # CostLens UK release notes
 
+## Version 1.0.2
+
+- About page: a short "Sister project: CoverLens" section linking to https://coverlens.samuelaikulola.com (same team; information only, no products or providers named). No change to calculations, data, privacy or the AGENTS.md scope rules.
+
 ## Version 1.0.1
 
 - Added CostLens icons for browser tabs and home-screen bookmarks.
